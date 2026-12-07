@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us - Cars Dealership</title>
+    
+    <!-- Bootstrap CSS CDN -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- Custom CSS Link (Django static format) -->
+    <!-- Note: If this is a pure static HTML file, use href="style.css". 
+         If it's a Django template, use href="{% static 'style.css' %}" -->
+    <link rel="stylesheet" href="style.css">
+    
+    <style>
+        /* Custom Styling for the About Page */
+        body {
+            background-color: #f8f9fa;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        .team-member {
+            transition: transform 0.3s ease;
+        }
+        .team-member:hover {
+            transform: translateY(-10px);
+        }
+        .profile-img {
+            width: 150px;
+            height: 150px;
+            object-fit: cover;
+            border-radius: 50%;
+            border: 4px solid #0d6efd;
+            margin-bottom: 15px;
+        }
+        .hero-section {
+            background: linear-gradient(135deg, #0d6efd, #0a58ca);
+            color: white;
+            padding: 60px 0;
+            margin-bottom: 40px;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navigation Bar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container">
+            <a class="navbar-brand" href="#">Cars Dealership</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="#">Home</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="#">About Us</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <div class="hero-section text-center">
+        <div class="container">
+            <h1 class="display-4">About Us</h1>
+            <p class="lead">Driving the future of car retailing in the U.S. since 1995.</p>
+        </div>
+    </div>
+
+    <!-- About Content -->
+    <div class="container">
+        <div class="row mb-5">
+            <div class="col-md-12 text-center">
+                <h2>Our Mission</h2>
+                <p class="lead text-muted">
+                    At Cars Dealership, we are dedicated to providing a seamless, transparent, and enjoyable car buying experience. 
+                    With branches nationwide, we connect our customers with the highest quality vehicles and exceptional service.
+                </p>
+            </div>
+        </div>
+
+        <!-- Team Section -->
+        <div class="row text-center mb-5">
+            <div class="col-md-12">
+                <h2>Meet Our Leadership Team</h2>
+                <hr class="w-25 mx-auto">
+            </div>
+            
+            <!-- Team Member 1 -->
+            <div class="col-md-4 team-member mt-4">
+                <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80" alt="John Doe" class="profile-img">
+                <h4>John Doe</h4>
+                <h6 class="text-primary">Chief Executive Officer</h6>
+                <p>John has over 20 years of experience in the automotive industry, leading our expansion across the U.S.</p>
+                <p><strong>Email:</strong> <a href="mailto:john.doe@carsdealership.com">john.doe@carsdealership.com</a></p>
+            </div>
+
+            <!-- Team Member 2 -->
+            <div class="col-md-4 team-member mt-4">
+                <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80" alt="Jane Smith" class="profile-img">
+                <h4>Jane Smith</h4>
+                <h6 class="text-primary">Head of Customer Experience</h6>
+                <p>Jane ensures that every customer interaction is top-notch, focusing on transparency and satisfaction.</p>
+                <p><strong>Email:</strong> <a href="mailto:jane.smith@carsdealership.com">jane.smith@carsdealership.com</a></p>
+            </div>
+
+            <!-- Team Member 3 -->
+            <div class="col-md-4 team-member mt-4">
+                <img src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80" alt="Mike Johnson" class="profile-img">
+                <h4>Mike Johnson</h4>
+                <h6 class="text-primary">Chief Technology Officer</h6>
+                <p>Mike leads our digital transformation, building the React and Django applications that power our platform.</p>
+                <p><strong>Email:</strong> <a href="mailto:mike.j@carsdealership.com">mike.j@carsdealership.com</a></p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white text-center py-3 mt-5">
+        <p class="mb-0">&copy; 2026 Cars Dealership. All Rights Reserved.</p>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
