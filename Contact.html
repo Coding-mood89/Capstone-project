@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - Cars Dealership</title>
+    
+    <!-- Bootstrap CSS CDN -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- Custom CSS Link (Django static format) -->
+    <link rel="stylesheet" href="style.css">
+    
+    <style>
+        /* Custom Styling for the Contact Page */
+        body {
+            background-color: #f8f9fa;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        .contact-header {
+            background: linear-gradient(135deg, #212529, #343a40);
+            color: white;
+            padding: 60px 0;
+            margin-bottom: 40px;
+        }
+        .contact-card {
+            background: white;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            padding: 30px;
+        }
+        .contact-icon {
+            font-size: 2rem;
+            color: #0d6efd;
+            margin-bottom: 15px;
+        }
+        .map-img {
+            width: 100%;
+            height: 300px;
+            object-fit: cover;
+            border-radius: 10px;
+            margin-bottom: 30px;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navigation Bar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container">
+            <a class="navbar-brand" href="#">Cars Dealership</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="#">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">About Us</a></li>
+                    <!-- Contact Us is Active here -->
+                    <li class="nav-item"><a class="nav-link active" aria-current="page" href="#">Contact Us</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Header Section -->
+    <div class="contact-header text-center">
+        <div class="container">
+            <h1 class="display-4">Contact Us</h1>
+            <p class="lead">We're here to help you find your perfect car.</p>
+        </div>
+    </div>
+
+    <!-- Main Content -->
+    <div class="container">
+        <!-- Office Image / Map Placeholder -->
+        <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80" alt="Our Office" class="map-img">
+
+        <div class="row">
+            <!-- Contact Information -->
+            <div class="col-md-5 mb-4">
+                <div class="contact-card h-100">
+                    <h3 class="mb-4">Get in Touch</h3>
+                    
+                    <div class="mb-3">
+                        <div class="contact-icon">📍</div>
+                        <h5>Headquarters</h5>
+                        <p class="text-muted">123 Auto Drive,<br>Detroit, MI 48226, USA</p>
+                    </div>
+                    
+                    <div class="mb-3">
+                        <div class="contact-icon">📞</div>
+                        <h5>Phone</h5>
+                        <p class="text-muted">Sales: (800) 555-0199<br>Support: (800) 555-0200</p>
+                    </div>
+
+                    <div class="mb-3">
+                        <div class="contact-icon">✉️</div>
+                        <h5>Email</h5>
+                        <p class="text-muted">support@carsdealership.com<br>sales@carsdealership.com</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Contact Form -->
+            <div class="col-md-7 mb-4">
+                <div class="contact-card h-100">
+                    <h3 class="mb-4">Send Us a Message</h3>
+                    <form>
+                        <div class="row">
+                            <div class="col-md-6 mb-3">
+                                <label for="firstName" class="form-label">First Name</label>
+                                <input type="text" class="form-control" id="firstName" placeholder="John" required>
+                            </div>
+                            <div class="col-md-6 mb-3">
+                                <label for="lastName" class="form-label">Last Name</label>
+                                <input type="text" class="form-control" id="lastName" placeholder="Doe" required>
+                            </div>
+                        </div>
+                        <div class="mb-3">
+                            <label for="email" class="form-label">Email Address</label>
+                            <input type="email" class="form-control" id="email" placeholder="john.doe@example.com" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="subject" class="form-label">Subject</label>
+                            <select class="form-select" id="subject">
+                                <option selected>General Inquiry</option>
+                                <option value="1">Sales</option>
+                                <option value="2">Service Appointment</option>
+                                <option value="3">Customer Support</option>
+                            </select>
+                        </div>
+                        <div class="mb-3">
+                            <label for="message" class="form-label">Message</label>
+                            <textarea class="form-control" id="message" rows="4" placeholder="How can we help you?" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary w-100">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white text-center py-3 mt-5">
+        <p class="mb-0">&copy; 2026 Cars Dealership. All Rights Reserved.</p>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
